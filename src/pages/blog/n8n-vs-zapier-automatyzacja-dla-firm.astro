@@ -9,7 +9,7 @@ import BlogLayout from '../../layouts/BlogLayout.astro';
     <ul>
       <li><strong>Zapier</strong> wygrywa prostotą i liczbą gotowych integracji — najlepszy na szybki start bez własnej infrastruktury.</li>
       <li><strong>n8n</strong> wygrywa kontrolą nad danymi (self-hosting), elastycznością i kosztem przy dużej liczbie operacji.</li>
-      <li>Dla firm przetwarzających <strong>dane wrażliwe</strong> lub działających pod <strong>RODO/NIS2</strong> n8n self-hosted jest zwykle bezpieczniejszym wyborem.</li>
+      <li>Dla firm przetwarzających <strong>dane wrażliwe</strong> lub działających pod <strong>RODO</strong> n8n self-hosted jest zwykle bezpieczniejszym wyborem.</li>
       <li>To nie jest wybór „na zawsze” — wiele firm zaczyna od Zapiera i migruje do n8n, gdy rosną wolumeny.</li>
     </ul>
   </div>
@@ -47,7 +47,7 @@ import BlogLayout from '../../layouts/BlogLayout.astro';
 
   <h2>Prywatność danych — często decydujące kryterium</h2>
 
-  <p>To obszar, w którym różnica jest największa i najczęściej przesądza o wyborze w B2B. W Zapierze dane przepływają przez infrastrukturę dostawcy w chmurze. Dla wielu zastosowań to nie problem. Ale jeśli przetwarzasz <strong>dane osobowe, dokumenty prawne, dane medyczne czy informacje objęte tajemnicą przedsiębiorstwa</strong>, wysyłanie ich przez zewnętrzny SaaS rodzi pytania o zgodność z RODO, a w niektórych branżach z NIS2.</p>
+  <p>To obszar, w którym różnica jest największa i najczęściej przesądza o wyborze w B2B. W Zapierze dane przepływają przez infrastrukturę dostawcy w chmurze. Dla wielu zastosowań to nie problem. Ale jeśli przetwarzasz <strong>dane osobowe, dokumenty prawne, dane medyczne czy informacje objęte tajemnicą przedsiębiorstwa</strong>, wysyłanie ich przez zewnętrzny SaaS rodzi pytania o zgodność z RODO.</p>
 
   <div class="callout">
     <p><strong>Dlatego dla wrażliwych procesów rekomenduję n8n self-hosted:</strong> dane nie opuszczają Twojej infrastruktury, masz pełną kontrolę nad logami i retencją, a w razie audytu możesz wykazać, gdzie i jak są przetwarzane. W połączeniu z lokalnym modelem LLM otrzymujesz przepływ AI, w którym wrażliwe informacje w ogóle nie trafiają do chmury.</p>
@@ -69,7 +69,7 @@ import BlogLayout from '../../layouts/BlogLayout.astro';
 
   <h3>Wybierz n8n, jeśli…</h3>
   <ul>
-    <li>zależy Ci na pełnej kontroli nad danymi (RODO/NIS2),</li>
+    <li>zależy Ci na pełnej kontroli nad danymi (RODO),</li>
     <li>masz duży wolumen operacji i chcesz przewidywalny, stały koszt,</li>
     <li>budujesz złożoną logikę lub agentów AI,</li>
     <li>chcesz łączyć modele lokalne i chmurowe w jednym przepływie.</li>
@@ -88,6 +88,6 @@ import BlogLayout from '../../layouts/BlogLayout.astro';
 
   <hr />
 
-  <p><strong>Podsumowanie.</strong> n8n i Zapier rozwiązują ten sam problem z różnych stron. Zapier kupujesz za prostotę i czas, n8n — za kontrolę i koszt przy skali. Dla firm dbających o prywatność danych i działających pod NIS2 częściej rekomenduję n8n self-hosted, zwłaszcza w parze z lokalnym LLM. Nie wiesz, co pasuje do Twoich procesów? <a href="/#kontakt">Umów bezpłatną konsultację</a> — dobierzemy narzędzie do realnego scenariusza, a nie odwrotnie.</p>
+  <p><strong>Podsumowanie.</strong> n8n i Zapier rozwiązują ten sam problem z różnych stron. Zapier kupujesz za prostotę i czas, n8n — za kontrolę i koszt przy skali. Dla firm dbających o prywatność danych częściej rekomenduję n8n self-hosted, zwłaszcza w parze z lokalnym LLM. Nie wiesz, co pasuje do Twoich procesów? <a href="/#kontakt">Umów bezpłatną konsultację</a> — dobierzemy narzędzie do realnego scenariusza, a nie odwrotnie.</p>
 
 </BlogLayout>

@@ -40,7 +40,6 @@ const Hero = () => (
               <div><span className="accent">→</span> AI Marketing Automation</div>
               <div><span className="accent">→</span> AI Agents &amp; Process Automation</div>
               <div><span className="accent">→</span> Custom AI Assistants</div>
-              <div><span className="accent">→</span> AI Implementations &amp; NIS2 Compliance</div>
             </div>
           </div>
         </div>

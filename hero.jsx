@@ -40,7 +40,6 @@ const Hero = () => (
               <div><span className="accent">→</span> Automatyzacja Marketingu AI</div>
               <div><span className="accent">→</span> Automatyzacja i Agenci AI dla Firm</div>
               <div><span className="accent">→</span> Spersonalizowane Asystenty AI</div>
-              <div><span className="accent">→</span> Wdrożenia AI i Compliance NIS2</div>
             </div>
           </div>
         </div>

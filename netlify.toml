@@ -14,7 +14,27 @@
 
 [[redirects]]
   from = "/NIS2.html"
-  to = "/NIS2/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/NIS2"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/NIS2/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nis2-dla-msp-checklista-90-dni"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nis2-dla-msp-checklista-90-dni/"
+  to = "/blog/"
   status = 301
 
 [[redirects]]
