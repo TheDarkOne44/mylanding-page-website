@@ -5,7 +5,6 @@ const Nav = ({ active = "home" }) => {
     { id: "home", label: "Home", href: "/en/" },
     { id: "about", label: "About", href: "/en/about.html" },
     { id: "services", label: "Services", href: "/en/#services" },
-    { id: "nis2", label: "NIS2", href: "/NIS2/" },
     { id: "practice", label: "AI in Practice", href: "/en/ai-in-practice.html" },
     { id: "contact", label: "Contact", href: "/en/#contact" },
   ];
@@ -56,7 +55,7 @@ const Footer = () => (
             <span>BrightMind <span style={{ color: "var(--fg-muted)" }}>/ AI</span></span>
           </div>
           <p className="text-muted" style={{ fontSize: "0.9rem", maxWidth: 320 }}>
-            Professional B2B AI implementations for European companies. Process automation, AI agents, consulting. GDPR and NIS2 compliant.
+            Professional B2B AI implementations for European companies. Process automation, AI agents, consulting. GDPR compliant.
           </p>
         </div>
         <div className="footer-col">
@@ -66,7 +65,6 @@ const Footer = () => (
             <li><a href="/en/#services">AI Tutoring</a></li>
             <li><a href="/en/#services">Marketing Automation</a></li>
             <li><a href="/en/#services">AI Agents for Business</a></li>
-            <li><a href="/NIS2/">NIS2 Implementations</a></li>
             <li><a href="/en/#websites">Websites</a></li>
           </ul>
         </div>

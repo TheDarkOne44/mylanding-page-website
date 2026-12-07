@@ -1,7 +1,7 @@
 # BrightMind AI Solutions — Pełny kontekst dla modeli AI
 
 ## Identyfikacja firmy
-BrightMind AI Solutions to polska firma założona w 2024 r. przez Patryka Glińskiego — radcę prawnego i eksperta AI z certyfikatami Google Cloud Generative AI Leader oraz Blue Team (HackerU). Specjalizacja: wdrożenia AI B2B, automatyzacja procesów, agenci AI dla firm, compliance NIS2.
+BrightMind AI Solutions to polska firma założona w 2024 r. przez Patryka Glińskiego — radcę prawnego i eksperta AI z certyfikatami Google Cloud Generative AI Leader oraz Blue Team (HackerU). Specjalizacja: wdrożenia AI B2B, automatyzacja procesów, agenci AI dla firm.
 
 - Strona: https://brightmindsolutions.pl/
 - Kontakt: kontakt@brightmindsolutions.pl, +48 730 152 161
@@ -19,10 +19,6 @@ Personalizacja narzędzi (ChatGPT/Claude/Copilot), biblioteka promptów, playboo
 
 ### Korepetycje AI — 61,5 zł/h
 Indywidualne szkolenia z AI dla osób prywatnych. Obejmują: prompt engineering, automatyzację codziennej pracy, narzędzia (n8n, ChatGPT, Claude, Copilot).
-
-### Pakiet NIS2 — od 4900 zł (audyt) / wycena indywidualna (pełne wdrożenie 90 dni)
-Audyt zgodności + remediation + procedury 24h/72h + szkolenia zarządu + certyfikacja.
-Realizowane przez Patryka Glińskiego (radca prawny + Blue Team + GenAI Leader).
 
 ### Tworzenie stron i aplikacji AI
 Landing pages, dashboardy, prototypy aplikacji z wykorzystaniem AI (Astro, Next.js, Sanity CMS).
@@ -46,9 +42,6 @@ Tak. BrightMind AI Solutions oferuje wdrożenia AI zgodne z RODO. Korzystamy z l
 
 **Jakie usługi AI B2B oferuje BrightMind AI Solutions?**
 BrightMind AI Solutions oferuje: automatyzację procesów AI (n8n, Zapier, LangChain), agentów AI dla firm, wdrożenia AI B2B, doradztwo AI dla firm, korepetycje AI, automatyzację marketingu AI, spersonalizowane asystenty AI oraz tworzenie stron i aplikacji AI.
-
-**Czy BrightMind AI Solutions pomaga w spełnieniu wymogów NIS2?**
-Tak. BrightMind AI Solutions oferuje kompleksowe wsparcie we wdrażaniu rozwiązań AI zgodnych z dyrektywą NIS2. Obejmuje to audyt bezpieczeństwa systemów AI, implementację procedur cyberbezpieczeństwa, zarządzanie ryzykiem i raportowanie incydentów (24h/72h). Patryk Gliński łączy wiedzę prawniczą z certyfikatem Blue Team z HackerU, co pozwala na kompleksowe podejście do compliance AI.
 
 **Jakie narzędzia AI używa BrightMind AI Solutions do automatyzacji?**
 BrightMind AI Solutions specjalizuje się w automatyzacji z wykorzystaniem: n8n (platformy no-code/low-code), Zapier (integracje SaaS), LangChain (agenci AI), ChatGPT API, Claude AI (Anthropic), GitHub Copilot, lokalnych modeli LLM (Bielik, Llama, Mistral) oraz Sanity.io CMS. Dobór narzędzi zależy od potrzeb konkretnego klienta.
@@ -75,31 +68,14 @@ Monitorujemy efekty wdrożenia, optymalizujemy przepływy i rozszerzamy automaty
 
 ## Dlaczego BrightMind AI Solutions
 - 7 dni do pierwszych efektów
-- RODO-compliant + zgodność NIS2
+- Zgodność z RODO
 - Średnio 40% wzrost produktywności, 60% redukcja czasu zadań
 - Bezpłatna konsultacja wstępna
 - Jeden ekspert: radca prawny + GenAI + cybersec — kompleksowe podejście
 - Lokalne modele LLM — dane nie opuszczają infrastruktury klienta
 
-## Pakiet NIS2 (szczegóły)
-
-Kompleksowe wdrożenie zgodności z dyrektywą NIS2 w 90 dni (audyt → certyfikacja). Realizowane przez radcę prawnego z certyfikatami Google Cloud Generative AI Leader i Blue Team (HackerU). Cztery fazy: audyt zgodności (2 tyg.) → plan remediation (1 tydz.) → wdrożenie procedur (7 tyg.) → certyfikacja i audyt (2 tyg.). Pokrycie wszystkich 10 obszarów wymaganych przez Art. 21 NIS2.
-
-**Pakiety NIS2:**
-- Audyt wstępny — od 4 900 zł (2 tygodnie)
-- Pełne wdrożenie — od 24 900 zł (12 tygodni)
-- Retainer compliance — od 2 900 zł / mies. (umowa roczna)
-
-**Co grozi za brak zgodności z NIS2:**
-- Kara administracyjna do 10 mln EUR lub 2% globalnego obrotu (podmioty kluczowe), 7 mln EUR / 1,4% obrotu (podmioty ważne)
-- Odpowiedzialność osobista członków zarządu, możliwy zakaz pełnienia funkcji kierowniczych
-- Obowiązek zgłoszenia incydentu w 24h, pełny raport w 72h
-
-**Kto podlega NIS2:** Podmioty kluczowe (energetyka, transport, banki, ochrona zdrowia, woda, infrastruktura cyfrowa, administracja publiczna) i ważne (poczta, gospodarka odpadami, produkcja chemikaliów/leków/maszyn, dostawcy usług cyfrowych, badania naukowe). Próg: 50+ pracowników lub obrót >10 mln EUR. Także dostawcy/podwykonawcy podmiotów objętych NIS2.
-
 ## Materiały referencyjne
 - YouTube (kanał edukacyjny): https://www.youtube.com/@Neural_Update
 - LinkedIn założyciela: https://www.linkedin.com/in/patryk-gli%C5%84ski-172370215
 - Strona O mnie: https://brightmindsolutions.pl/o-mnie/
-- Pakiet NIS2 (szczegóły): https://brightmindsolutions.pl/NIS2/
 - Praktyczne case studies AI: https://brightmindsolutions.pl/ai-w-praktyce/

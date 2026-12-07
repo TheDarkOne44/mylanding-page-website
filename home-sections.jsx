@@ -8,7 +8,6 @@ const Services = () => {
     { icon: "chart", title: "Automatyzacja Marketingu AI", desc: "Kompleksowa automatyzacja marketingu z wykorzystaniem AI. Treści reklamowe, posty społecznościowe, kampanie e-mailowe i grafiki generowane przez AI — bez ręcznej pracy." },
     { icon: "cpu", title: "Automatyzacja i Agenci AI dla Firm", desc: "Inteligentni agenci i zaawansowane przepływy automatyzacji z wykorzystaniem n8n, Zapier i LangChain. Automatyzuję powtarzalne procesy, integruję systemy i tworzę autonomicznych agentów AI wykonujących złożone zadania bez Twojego udziału." },
     { icon: "bot", title: "Spersonalizowane Asystenty AI", desc: "Projektowanie i wdrażanie dedykowanych asystentów AI dopasowanych do specyfiki branży. Od automatyzacji obsługi klienta, przez analizę dokumentów prawnych i medycznych, po wsparcie w rolnictwie precyzyjnym. Pełna integracja z istniejącymi systemami." },
-    { icon: "shield", title: "Wdrożenia AI i Compliance NIS2", desc: "Kompleksowe wsparcie we wdrażaniu rozwiązań AI zgodnych z dyrektywą NIS2. Audyt bezpieczeństwa, procedury cyberbezpieczeństwa, zarządzanie ryzykiem i raportowanie incydentów. Spełnij wymogi regulacyjne wykorzystując potencjał AI.", tag: "Flagship", featured: true, href: "NIS2.html" },
   ];
 
   return (
@@ -297,7 +296,7 @@ const Process = () => {
   );
 };
 
-// === FAQ (z oryginału + 2 dodane: NIS2, certyfikaty) ===
+// === FAQ ===
 const FAQ = () => {
   const [open, setOpen] = React.useState(0);
   const items = [
@@ -398,7 +397,7 @@ const Contact = () => (
             <FormField label="Adres e-mail" name="email" required type="email" placeholder="jan@firma.pl" />
             <FormField label="Numer telefonu" name="phone" type="tel" placeholder="+48 123 456 789" />
             <FormField label="Nazwa firmy" name="company" placeholder="Firma sp. z o.o." />
-            <FormSelect label="Czego dotyczy zapytanie?" name="subject" options={["Doradztwo AI dla firm", "Korepetycje AI", "Automatyzacja marketingu", "Agenci AI / automatyzacja", "Spersonalizowane asystenty", "Wdrożenia NIS2", "Strona internetowa", "Inne"]} />
+            <FormSelect label="Czego dotyczy zapytanie?" name="subject" options={["Doradztwo AI dla firm", "Korepetycje AI", "Automatyzacja marketingu", "Agenci AI / automatyzacja", "Spersonalizowane asystenty", "Strona internetowa", "Inne"]} />
             <FormTextarea label="Opis projektu / dodatkowe informacje" name="message" required placeholder="Opisz swoje potrzeby, oczekiwania i cele projektu. Im więcej szczegółów, tym lepiej dopasuję ofertę." />
             <label style={{ display: "flex", gap: 10, fontSize: "0.85rem", color: "var(--fg-muted)", lineHeight: 1.5 }}>
               <input type="checkbox" name="privacy_consent" required style={{ marginTop: 4 }} />

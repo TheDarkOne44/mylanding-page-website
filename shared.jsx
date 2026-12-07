@@ -5,7 +5,6 @@ const Nav = ({ active = "home" }) => {
     { id: "home", label: "Strona Główna", href: "index.html" },
     { id: "about", label: "O mnie", href: "o-mnie.html" },
     { id: "services", label: "Usługi", href: "index.html#uslugi" },
-    { id: "nis2", label: "NIS2", href: "NIS2.html" },
     { id: "practice", label: "AI w Praktyce", href: "ai-w-praktyce.html" },
     { id: "contact", label: "Kontakt", href: "index.html#kontakt" },
   ];
@@ -56,7 +55,7 @@ const Footer = () => (
             <span>BrightMind <span style={{ color: "var(--fg-muted)" }}>/ AI</span></span>
           </div>
           <p className="text-muted" style={{ fontSize: "0.9rem", maxWidth: 320 }}>
-            Profesjonalne wdrożenia AI B2B dla polskich firm. Automatyzacja procesów, agenci AI, doradztwo. Zgodne z RODO i NIS2.
+            Profesjonalne wdrożenia AI B2B dla polskich firm. Automatyzacja procesów, agenci AI, doradztwo. Zgodne z RODO.
           </p>
         </div>
         <div className="footer-col">
@@ -66,7 +65,6 @@ const Footer = () => (
             <li><a href="index.html#uslugi">Korepetycje AI</a></li>
             <li><a href="index.html#uslugi">Automatyzacja marketingu</a></li>
             <li><a href="index.html#uslugi">Agenci AI dla firm</a></li>
-            <li><a href="NIS2.html">Wdrożenia NIS2</a></li>
             <li><a href="index.html#strony">Strony internetowe</a></li>
           </ul>
         </div>

@@ -56,26 +56,6 @@ export const posts = [
     },
   },
   {
-    slug: 'nis2-dla-msp-checklista-90-dni',
-    title: 'NIS2 dla MŚP — checklista wdrożenia w 90 dni',
-    description:
-      'Praktyczny przewodnik po wdrożeniu dyrektywy NIS2 w małej i średniej firmie. Checklista 90 dni, analiza luki, polityki bezpieczeństwa, raportowanie incydentów i odpowiedzialność zarządu.',
-    excerpt:
-      'Dyrektywa NIS2 obejmuje znacznie więcej firm niż jej poprzedniczka. Pokazuję krok po kroku, jak w 90 dni przejść od zera do zgodności — bez kosztownego konsultingu korporacyjnego.',
-    category: 'Compliance NIS2',
-    date: '2026-06-16',
-    dateModified: '2026-06-16',
-    readingTime: 16,
-    keywords:
-      'NIS2 dla MŚP, wdrożenie NIS2, checklista NIS2, audyt NIS2 cena, dyrektywa NIS2 małe firmy, compliance NIS2, cyberbezpieczeństwo MŚP',
-    cover: {
-      hue: 'shield',
-      label: 'Compliance',
-      image: '/blog/blog_03_nis2_checklista_v2.png',
-      alt: 'Checklista wdrożenia dyrektywy NIS2 w małej i średniej firmie w 90 dni',
-    },
-  },
-  {
     slug: 'ile-kosztuje-wdrozenie-ai-w-firmie-b2b',
     title: 'Ile kosztuje wdrożenie AI w firmie? Realne widełki B2B na 2026',
     description:
@@ -119,7 +99,7 @@ export const posts = [
     slug: 'lokalne-llm-dla-firm',
     title: 'Lokalne modele LLM dla firm — kiedy warto i jak zacząć',
     description:
-      'Lokalne modele LLM (Llama, Mistral, Qwen) na własnej infrastrukturze: prywatność danych, zgodność z RODO i NIS2, wymagania sprzętowe, koszty i kiedy lokalny model bije API chmurowe.',
+      'Lokalne modele LLM (Llama, Mistral, Qwen) na własnej infrastrukturze: prywatność danych, zgodność z RODO, wymagania sprzętowe, koszty i kiedy lokalny model bije API chmurowe.',
     excerpt:
       'Nie każda firma może wysyłać dane do chmury OpenAI czy Anthropic. Lokalne LLM to dziś realna alternatywa — pokazuję, kiedy się opłacają, jakiego sprzętu wymagają i od czego zacząć.',
     category: 'Bezpieczeństwo',
